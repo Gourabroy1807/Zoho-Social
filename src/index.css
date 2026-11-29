@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  /* Zoho Social Primary Palette */
+  --color-zoho-deep: #0A192F;
+  /* Deep Blue - Main Sidebar / Header */
+  --color-zoho-navy: #1E293B;
+  /* Navy Blue - Secondary dark panels / cards */
+  --color-zoho-gray: #F8FAFC;
+  /* Soft Gray - Dashboard background */
+  --color-zoho-accent: #2563EB;
+  /* Accent Blue - Primary buttons & active links */
+
+  /* Social Platform Accent Colors */
+  --color-brand-twitter: #1DA1F2;
+  --color-brand-linkedin: #0A66C2;
+  --color-brand-facebook: #1877F2;
+  --color-brand-instagram: #E4405F;
+  --color-brand-youtube: #FF0000;
+}
